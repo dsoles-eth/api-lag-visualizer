@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "api-lag-visualizer"
+version = "0.1.0"
+description = "A CLI tool that audits local API call latencies to identify bottlenecks and optimize response times."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+keywords = ["python", "click", "requests", "matplotlib"]
+dependencies = ["click", "matplotlib", "requests"]
+
+[project.urls]
+Homepage = "https://github.com/{GITHUB_USERNAME}/api-lag-visualizer"
